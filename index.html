@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Motion Kreatif · by Trikarya Kelana</title>
+<meta name="claude:search" content="Motion Kreatif ialah laman kelas online dalam Bahasa Melayu by Trikarya Kelana. Pelajar ikut 13 pelajaran ringkas untuk buat video motion dengan AI, tanda senarai semak, salin prompt dari Prompt Library, rujuk Kamus Motion dan bina brief di Katalog Gaya. Paparan bersih warna navy dan teal, mesra telefon.">
 <meta name="description" content="Kelas Content AI Motion versi Malaysia. Sembang je, video siap. 13 pelajaran ringkas by Trikarya Kelana.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>html{scroll-behavior:smooth}body{margin:0;background:#fff;color:#21223F;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;padding:26px 5% 60px}</style>
 </head>
@@ -17,7 +17,7 @@
 .mk a:not(.btn):not(.tab){color:inherit}
 @keyframes mkUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes mkDrift{0%,100%{transform:translate(0,0)}50%{transform:translate(10px,-14px)}}
-@media (max-width:820px){.mk .two{grid-template-columns:1fr}.mk .tabs{gap:2px;padding:5px}.mk .tab{padding:10px 8px;font-size:12.5px}.mk .tab svg{display:none}.mk .mini .bar{width:80px}}
+@media (max-width:820px){.mk .two{grid-template-columns:1fr}.mk .tabs{gap:2px;padding:5px}.mk .tab{padding:10px 12px;font-size:13px;flex:0 0 auto}.mk .tab svg{display:none}.mk .mini .bar{width:80px}}
 @media (prefers-reduced-motion:reduce){.mk *,.mk *::before,.mk *::after{animation:none!important;transition:none!important}}
 .mk .eyebrow{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:700}
 .mk .top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
@@ -116,12 +116,21 @@
 .mk .styles{max-height:270px;overflow:auto;padding:2px;margin-top:10px}
 .mk .sfoot{margin-top:46px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mut)}
 .mk .sfoot b{color:var(--ink)}
+.mk .badge{display:inline-block;padding:4px 10px;border-radius:99px;font-size:11.5px;font-weight:700;letter-spacing:.04em;background:var(--soft);color:var(--mut)}
+.mk .badge.ok{background:var(--tq2);color:var(--tq3)}
+.mk .badge.go{background:#FFF1DC;color:#9A5B00}
+.mk .pgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.mk .pgrid .prompt{margin-top:0}
+.mk .pwhen{font-size:13px;color:var(--mut);margin-top:8px}
+.mk .kitem{padding:16px 0;border-bottom:1px solid var(--line)}
+.mk .kitem b{font-family:var(--hf);font-size:17px;color:var(--ink)}
+.mk .kitem p{color:var(--mut);margin-top:4px;font-size:15px}
 .mk .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#21223F;color:#fff;padding:10px 18px;border-radius:99px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:all .25s;z-index:99}
 .mk .toast.on{opacity:1;transform:translate(-50%,0)}</style>
 <div class="mk" id="mk">
 <div class="top"><a class="brand" href="#utama"><b>Motion <i>Kreatif</i></b><span>by Trikarya Kelana</span></a>
 <div class="mini"><span id="mk-txt">0 / 13 siap</span><div class="bar"><i id="mk-bar"></i></div></div></div>
-<nav class="tabs"><a class="tab" data-nav="utama" href="#utama"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>Utama</a><a class="tab" data-nav="kelas" href="#kelas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg>Kelas</a><a class="tab" data-nav="katalog" href="#katalog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Katalog Gaya</a><a class="tab" data-nav="muat-turun" href="#muat-turun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>Muat Turun</a></nav>
+<nav class="tabs"><a class="tab" data-nav="utama" href="#utama"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>Utama</a><a class="tab" data-nav="kelas" href="#kelas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg>Kelas</a><a class="tab" data-nav="katalog" href="#katalog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Katalog Gaya</a><a class="tab" data-nav="prompt" href="#prompt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Prompt</a><a class="tab" data-nav="kamus" href="#kamus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 13h4"/></svg>Kamus</a><a class="tab" data-nav="muat-turun" href="#muat-turun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>Muat Turun</a></nav>
 <div id="mk-app"></div>
 <div class="toast" id="mk-toast">Disalin</div>
 </div>
@@ -282,7 +291,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 const fill=s=>s.split("{SKILL}").join(CONFIG.skill);
 const nDone=()=>L.filter(l=>S.done[l.id]).length;
 const nextL=()=>L.find(l=>!S.done[l.id])||L[0];
-const VIEWS=["utama","kelas","katalog","muat-turun"];
+const VIEWS=["utama","kelas","katalog","prompt","kamus","muat-turun"];
 function toast(t){const el=$("#mk-toast"); el.textContent=t; el.classList.add("on"); clearTimeout(toast.t); toast.t=setTimeout(()=>el.classList.remove("on"),1500);}
 function copy(text){
   const fb=()=>{const ta=document.createElement("textarea"); ta.value=text; ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta); ta.select(); try{document.execCommand("copy"); toast("Disalin");}catch(_){toast("Tekan lama untuk salin");} ta.remove();};
@@ -314,13 +323,15 @@ function vUtama(){
    <div class="grid">
     <a class="card" href="#kelas"><span class="num">▶</span><h3>Video kelas</h3><p>13 pelajaran ringkas dengan senarai semak dan prompt sedia salin.</p></a>
     <a class="card" href="#katalog" style="animation-delay:.08s"><span class="num">K</span><h3>Katalog Gaya</h3><p>Pilih jenis video dan gaya, isi brief, kemudian salin prompt.</p></a>
-    <a class="card" href="#muat-turun" style="animation-delay:.16s"><span class="num">↓</span><h3>Muat turun skill</h3><p>Versi ${esc(CONFIG.skillVersi)}. Fail zip skill dan cara pasang.</p></a>
+    <a class="card" href="#prompt" style="animation-delay:.12s"><span class="num">P</span><h3>Prompt Library</h3><p>Prompt sedia salin untuk setiap peringkat, dari pasang skill sampai render.</p></a>
+    <a class="card" href="#kamus" style="animation-delay:.16s"><span class="num">A-Z</span><h3>Kamus Motion</h3><p>Istilah yang selalu keluar dalam kelas, diterangkan dalam bahasa mudah.</p></a>
+    <a class="card" href="#muat-turun" style="animation-delay:.2s"><span class="num">↓</span><h3>Muat turun skill</h3><p>Versi ${esc(CONFIG.skillVersi)}. Fail zip skill dan cara pasang.</p></a>
    </div></section>
   <div class="cta"><h2>Idea dah ada. Jom jadikan video.</h2><p>Mula dari Modul 1, ikut satu demi satu.</p><div class="row"><a class="btn dark" href="#${nx.id}">${n?"Sambung belajar":"Mula belajar sekarang"}</a></div></div>${foot()}`;
 }
 function vKelas(){
   let h=`<div class="eyebrow">Motion Kreatif</div><h1 class="ltitle">Semua modul</h1><p class="sub">11 modul · ${L.length} pelajaran · ${nDone()} siap. Setiap satu di bawah 4 minit.</p>`,i=0;
-  FASA.forEach(f=>{h+=`<div class="fasa"><b>${f.nama}</b><span></span></div><p class="finfo">${f.info}</p><div class="grid">${L.filter(l=>l.fasa===f.id).map(l=>cardL(l,i++)).join("")}</div>`;});
+  FASA.forEach(f=>{const ls=L.filter(l=>l.fasa===f.id),d=ls.filter(l=>S.done[l.id]).length,bd=d===ls.length?'<em class="badge ok" style="font-style:normal">Siap</em>':d?'<em class="badge go" style="font-style:normal">Sedang belajar</em>':'<em class="badge" style="font-style:normal">Belum mula</em>';h+=`<div class="fasa"><b>${f.nama}</b><span></span>${bd}</div><p class="finfo">${f.info}</p><div class="grid">${L.filter(l=>l.fasa===f.id).map(l=>cardL(l,i++)).join("")}</div>`;});
   return h+foot();
 }
 function vLesson(l){
@@ -372,6 +383,45 @@ function vKatalog(){
    <div class="prompt" style="margin-top:0"><div class="ph"><span class="eyebrow">Prompt</span><button class="btn dark sm" id="mk-salin">Salin prompt</button></div><pre id="mk-brief">${esc(briefText())}</pre></div>
    <div class="row"><button class="btn ghost sm" id="mk-reset">Mula semula</button><a class="btn sm" href="#m7">Ke Modul 7 →</a></div></div>${foot()}`;
 }
+const PLIB=[
+ {k:"Persediaan",info:"Guna sekali sahaja semasa mula.",p:[["Tolong install skill ini ke claude saya","Selepas seret zip skill ke dalam chat (Modul 5.1)"],["Tolong sediakan tools yang diperlukan untuk menjalankan skill {SKILL} di claude saya","Sebelum render pertama di komputer (Modul 5.2)"],["Tolong pasang skill dari zip ini ke claude saya, ganti versi {SKILL} yang lama","Bila ada versi skill baharu"]]},
+ {k:"Konsep & skrip",info:"Selepas tampal brief dari Katalog Gaya.",p:[["konsep A","Pilih satu daripada tiga konsep (Modul 7)"],["setuju","Luluskan rundown supaya Claude mula bina (Modul 7)"],["babak 3 pendekkan sikit","Ubah skrip sebelum suara dibuat (Modul 8)"],["teruskan","Selepas dengar suara babak 1 dan puas hati (Modul 8)"]]},
+ {k:"Semakan",info:"Satu ayat, satu perubahan. Claude ubah bahagian yang disebut sahaja.",p:[["tajuk besarkan lagi","Teks tajuk terlalu kecil (Modul 9)"],["babak 2 perlahankan sikit, terlalu laju","Contoh: rentak babak terlalu cepat"],["tukar warna latar jadi lebih cerah","Contoh: warna nampak gelap atau pudar"],["letak logo saya di babak akhir","Contoh: lampirkan fail logo bersama ayat ini"],["buat versi 9:16 untuk TikTok","Contoh: video asal 16:9, nak versi menegak"]]},
+ {k:"Render",info:"Bila pratonton dah okey.",p:[["render jadi mp4","Mula eksport (Modul 10)"],["teruskan","Selepas tonton ujian 8 saat (Modul 10)"]]}
+];
+const KAMUS=[
+ ["Babak","Satu bahagian dalam video, macam satu adegan. Video 30 saat biasanya ada 4 hingga 6 babak."],
+ ["Brief","Ringkasan apa yang anda mahu: jenis video, gaya, topik, penonton, tempoh dan format. Dibina di Katalog Gaya."],
+ ["Connector","Sambungan antara Claude dengan aplikasi lain, contohnya ElevenLabs, supaya Claude boleh guna aplikasi itu terus."],
+ ["Explainer","Video yang menerangkan satu topik dari mula sampai habis, biasanya 30 hingga 90 saat."],
+ ["Format","Bentuk bingkai video. 16:9 melintang untuk YouTube, 9:16 menegak untuk TikTok dan Reels, 1:1 segi empat sama untuk feed."],
+ ["Kinetic type","Gaya video yang teksnya bergerak mengikut suara, tanpa watak."],
+ ["Konsep","Idea cerita untuk video anda. Claude beri tiga, anda pilih satu."],
+ ["Kredit","Unit penggunaan ElevenLabs. Setiap huruf skrip dan setiap kesan bunyi guna kredit."],
+ ["MP4","Jenis fail video yang boleh dimuat naik ke hampir semua platform."],
+ ["Opener","Pembuka pendek di awal video untuk tarik perhatian."],
+ ["Pratonton","Tontonan awal dalam browser sebelum video dieksport, supaya boleh dibetulkan dulu."],
+ ["Prompt","Arahan yang anda taip atau tampal kepada Claude."],
+ ["Render","Proses menukar animasi kepada fail video MP4."],
+ ["Rundown","Jadual video saat demi saat: babak, ayat dan visual. Semak di sini sebelum Claude mula bina."],
+ ["SFX","Kesan bunyi pendek seperti whoosh, pop dan klik."],
+ ["Skill","Pakej arahan yang dipasang dalam Claude supaya ia tahu cara buat video motion."],
+ ["Skrip","Ayat yang akan dibaca oleh suara pencerita."],
+ ["Tab Code","Ruang dalam aplikasi Claude desktop tempat Claude bekerja dengan fail di komputer anda."],
+ ["Voiceover (VO)","Suara pencerita yang membaca skrip sepanjang video."]
+];
+function vPrompt(){
+  return `<div class="eyebrow">Alat belajar</div><h1 class="ltitle">Prompt Library</h1>
+  <p class="sub">Semua prompt kelas di satu tempat. Tekan Salin, tampal dalam chat Claude. Yang bertanda "Contoh" boleh diubah ikut video anda.</p>
+  ${PLIB.map(g=>`<div class="fasa"><b>${g.k}</b><span></span></div><p class="finfo">${g.info}</p><div class="pgrid">${g.p.map(x=>`<div class="prompt"><div class="ph"><span class="eyebrow">Prompt</span><button class="btn dark sm" data-copy="${esc(fill(x[0]))}">Salin</button></div><pre>${esc(fill(x[0]))}</pre><div class="pwhen">${esc(x[1])}</div></div>`).join("")}</div>`).join("")}
+  <div class="cta"><h2>Nak prompt penuh untuk video baharu?</h2><p>Bina brief di Katalog Gaya, prompt dijana terus.</p><div class="row"><a class="btn dark" href="#katalog">Buka Katalog Gaya</a></div></div>${foot()}`;
+}
+function vKamus(){
+  return `<div class="eyebrow">Alat belajar</div><h1 class="ltitle">Kamus Motion</h1>
+  <p class="sub">Istilah yang selalu keluar dalam kelas. Taip untuk cari.</p>
+  <input class="fld" id="mk-ck" placeholder="Cari istilah, contohnya render" autocomplete="off" style="margin-top:14px">
+  <div id="mk-kamus">${KAMUS.map(k=>`<div class="kitem" data-label="${esc((k[0]+" "+k[1]).toLowerCase())}"><b>${esc(k[0])}</b><p>${esc(k[1])}</p></div>`).join("")}</div>${foot()}`;
+}
 function vMuat(){
   const ada=!!CONFIG.skillZipUrl, up="Tolong pasang skill dari zip ini ke claude saya, ganti versi "+CONFIG.skill+" yang lama";
   return `<div class="eyebrow">Fail kelas</div><h1 class="ltitle">Muat turun skill</h1>
@@ -384,7 +434,7 @@ function vMuat(){
 let first=true;
 function render(){
   const h=(location.hash||"#utama").slice(1), l=L.find(x=>x.id===h);
-  $("#mk-app").innerHTML=`<div class="view">${l?vLesson(l):h==="kelas"?vKelas():h==="katalog"?vKatalog():h==="muat-turun"?vMuat():vUtama()}</div>`;
+  $("#mk-app").innerHTML=`<div class="view">${l?vLesson(l):h==="kelas"?vKelas():h==="katalog"?vKatalog():h==="prompt"?vPrompt():h==="kamus"?vKamus():h==="muat-turun"?vMuat():vUtama()}</div>`;
   const nav=l?"kelas":(VIEWS.includes(h)?h:"utama");
   root.querySelectorAll("[data-nav]").forEach(a=>a.classList.toggle("on",a.dataset.nav===nav));
   progress();
@@ -407,6 +457,7 @@ root.addEventListener("click",e=>{
 },true);
 root.addEventListener("input",e=>{
   if(e.target.id==="mk-topik"){S.brief.topik=e.target.value; refreshBrief();}
+  if(e.target.id==="mk-ck"){const q=e.target.value.trim().toLowerCase(); root.querySelectorAll("#mk-kamus .kitem").forEach(o=>o.style.display=o.dataset.label.indexOf(q)>=0?"":"none");}
   if(e.target.id==="mk-cari"){const q=e.target.value.trim().toLowerCase(); root.querySelectorAll("#mk-gaya .opt").forEach(o=>o.style.display=o.dataset.label.indexOf(q)>=0?"":"none");}
 });
 window.addEventListener("hashchange",render);
